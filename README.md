@@ -1,1 +1,1 @@
-bahrgame.github.io/IT-GuideWebSite/
+https://bahrgame.github.io/IT-GuideWebSite/
